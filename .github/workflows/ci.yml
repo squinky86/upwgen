@@ -24,7 +24,7 @@ jobs:
             os: ubuntu-26.04
             configure: -DCMAKE_BUILD_TYPE=Release
           - name: macOS Clang
-            os: macos-14
+            os: macos-26
             configure: -DCMAKE_BUILD_TYPE=Release
           - name: Windows MSVC x64
             os: windows-2025
